@@ -5,7 +5,7 @@ name = "LibreSpeed"
 description.en = "Very lightweight Speedtest"
 description.fr = "Test de vitesse de connexion très léger"
 
-version = "6.3.2~ynh1"
+version = "6.3.3~ynh1"
 
 maintainers = ["Augustin Rungeard"]
 
@@ -57,8 +57,8 @@ ram.runtime = "50M"
 
 [resources]
         [resources.sources.main]
-        url = "https://github.com/librespeed/speedtest/archive/refs/tags/v6.3.2.tar.gz"
-        sha256 = "7e034711e78e92546dd1ba583783bf25bcc94f97b00dc7104382cf6b5b47c6c6"
+        url = "https://github.com/librespeed/speedtest/archive/refs/tags/v6.3.3.tar.gz"
+        sha256 = "6674dfe441e568f947b13f4d08c95c702740d30c839fe092ad1730714189c54f"
         autoupdate.strategy = "latest_github_tag"
 
     [resources.system_user]
